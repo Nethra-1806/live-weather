@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; padding: 2rem 1rem; font-family: "Trebuchet MS", sans-serif;
+  background: #dcecf7; color: #14304a; }
+main { max-width: 640px; margin: auto; }
+h1 { margin-bottom: 1.5rem; }
+label { display: block; margin-bottom: .4rem; }
+.row { display: flex; gap: .5rem; }
+input, button { font: inherit; padding: .75rem 1rem; border: 2px solid #14304a; border-radius: 8px; }
+input { flex: 1; min-width: 0; }
+input[aria-invalid="true"] { border-color: #b3261e; }
+button { background: #14304a; color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+#status { margin: 1rem 0; min-height: 1.4em; }
+#status.error { color: #b3261e; font-weight: bold; }
+#current { background: #14304a; color: #fff; padding: 1.5rem; border-radius: 16px; text-align: center; }
+#current .icon { font-size: 4rem; }
+#current .temp { font-size: 4.5rem; font-weight: bold; }
+#forecast { list-style: none; padding: 0; margin-top: 1rem; }
+#forecast li { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem;
+  padding: .8rem 0; border-bottom: 1px solid #14304a44; }
+#forecast li span:last-child { text-align: right; }
